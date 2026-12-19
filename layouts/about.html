@@ -1,7 +1,7 @@
 {{ define "main" }}
 <main class="about-grid">
   <aside class="about-side">
-    {{ partial "portrait.html" (dict "alt" .Params.photo_alt "class" "about-photo") }}
+    {{ partial "portrait.html" (dict "alt" (T "portraitAlt") "class" "about-photo") }}
     <div class="about-side-meta">
       <div class="kicker">{{ .Params.education_title }}</div>
       <ol class="edu-list">
@@ -20,8 +20,11 @@
     <h1 class="page-title">{{ .Title }}</h1>
     <div class="prose">
       <p class="prose-lead">{{ .Params.lead }}</p>
-      {{ .Content }}
+      <div class="prose-text">
+        {{ .Content }}
+      </div>
     </div>
+    <p class="about-closing">{{ .Params.closing | markdownify }}</p>
   </div>
 </main>
 {{ end }}

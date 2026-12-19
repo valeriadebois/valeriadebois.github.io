@@ -3,8 +3,8 @@ title: Chi sono
 layout: about
 description: Valeria De Bois, biologa nutrizionista specializzata in nutrizione pediatrica e nella prevenzione e gestione delle patologie dismetaboliche.
 aliases: [/about.html]
-photo_alt: Ritratto di Valeria De Bois
-lead: Sono Valeria De Bois, biologa nutrizionista specializzata in nutrizione pediatrica e nella prevenzione e gestione delle patologie dismetaboliche.
+lead: Sono una Biologa Nutrizionista e mi occupo di nutrizione con particolare interesse per la prevenzione e la promozione della salute attraverso l'alimentazione.
+closing: Visita il mio [**blog**](/blog/) per saperne di più oppure [**scrivimi**](/contatti/) per prenotare la tua prima consulenza.
 education_title: Formazione
 education:
   - name: Corso di Nutrizione Pediatrica
@@ -13,17 +13,12 @@ education:
     place: Università di Siena
   - name: Master di II livello in Alimentazione ed Educazione alla Salute
     place: Università di Bologna
-  - name: Laurea triennale e magistrale in Scienze Biologiche e Biologia Molecolare
-    place: Università degli Studi di Firenze
   - name: Ricercatrice — ISPRO
     place: Istituto per lo Studio, la Prevenzione e la Rete Oncologica
+  - name: Laurea triennale e magistrale in Scienze Biologiche e Biologia Molecolare
+    place: Università degli Studi di Firenze
 ---
 
-Credo che l'alimentazione non debba essere vissuta come un insieme di regole rigide, ma come una leva concreta per la salute. Per questo il mio approccio guarda alla persona nella sua globalità: genetica, stile di vita, attività fisica e ambiente contano tanto quanto ciò che c'è nel piatto.
+Considero la nutrizione uno strumento di **prevenzione e salute**, da adattare alle esigenze della persona e alle diverse fasi della vita.&nbsp;Il mio approccio è personalizzato e basato sulle **evidenze scientifiche**, con l’obiettivo di promuovere consapevolezza e autonomia nelle scelte alimentari.
 
-Il vero cambiamento passa dall'educazione alimentare: non regole imposte dall'esterno, ma strumenti che la persona impara a usare in autonomia, giorno dopo giorno.
-
-Seguo adulti, bambini e famiglie, con particolare attenzione alle fasi in cui si costruiscono le basi della salute futura: **gravidanza, allattamento, infanzia** e **adolescenza**.
-
-Visita il mio [**blog**](/blog/) per saperne di più oppure [**scrivimi**](/contatti/) per prenotare la tua prima consulenza.
-{.closing}
+Seguo **adulti, bambini e famiglie**, con particolare attenzione alle fasi in cui si costruiscono le basi della salute futura: **gravidanza, allattamento, infanzia e adolescenza**.&nbsp;Mi occupo inoltre di **nutrizione clinica e prevenzione**, affiancando chi necessita di un intervento nutrizionale specifico e chi desidera semplicemente **prendersi cura della propria alimentazione**, migliorare le proprie abitudini e promuovere la propria salute attraverso scelte consapevoli e sostenibili.

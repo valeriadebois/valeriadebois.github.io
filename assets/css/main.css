@@ -326,10 +326,12 @@ span.lang-btn { cursor: default; }
 .edu-place { font-family: var(--serif); font-style: italic; font-size: 15px; color: var(--muted); }
 
 .prose { font-size: 17px; line-height: 1.72; color: var(--text); max-width: 66ch; text-wrap: pretty; }
-.prose p { margin: 0 0 14px; }
-.prose .prose-lead { font-family: var(--serif); font-size: 22px; line-height: 1.45; margin: 0 0 20px; color: var(--ink); }
-.prose .closing { margin: 26px 0 0; }
-.prose a { color: var(--rosa); text-decoration: none; cursor: pointer; }
+.prose .prose-lead { text-align: justify; font-family: Cardo; font-size: 19px; }
+.prose-text { margin: 0 0 14px; }
+.prose-text p { color: #0C0C0C; text-align: justify; }
+.prose-text p + p { color: #040404; }
+.about-closing { margin: 44px 0 0; text-align: left; font-size: 17px; }
+.about-closing a { color: var(--rosa); text-decoration: none; cursor: pointer; }
 
 /* ---------- Servizi ---------- */
 
@@ -454,7 +456,6 @@ span.lang-btn { cursor: default; }
   .about-side-meta { width: 100%; }
   .about-body { text-align: left; margin-top: 26px; }
   .prose { font-size: 16px; }
-  .prose .prose-lead { font-size: 19px; }
 
   .svc-main { padding: 14px 0 10px; }
   .svc-head { max-width: none; text-align: center; margin: 0 0 26px; }
