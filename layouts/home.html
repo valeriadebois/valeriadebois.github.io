@@ -79,7 +79,7 @@
     </div>
     <div data-hscroll="1" class="cards">
       {{- range sort (where (site.GetPage "/blog").Pages "Params.home" "!=" nil) "Params.home" }}
-      {{ partial "card.html" (dict "page" .) }}
+      {{ partial "card.html" (dict "page" . "here" $) }}
       {{- end }}
     </div>
   </section>

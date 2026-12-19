@@ -11,7 +11,7 @@
     </div>
     <div data-hscroll="1" class="cards">
       {{- range where $.Pages "Params.blog_section" .n }}
-      {{ partial "card.html" (dict "page" . "excerpt" true) }}
+      {{ partial "card.html" (dict "page" . "here" $ "excerpt" true) }}
       {{- end }}
     </div>
   </section>

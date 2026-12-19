@@ -1,8 +1,10 @@
-{{- /* Article card. Call with (dict "page" <article> "excerpt" true). */ -}}
+{{- /* Article card. Call with (dict "page" <article> "here" <current page> "excerpt" true).
+     The image path is relative to "here", so it also works when the site is not at the root of a domain. */ -}}
 {{- $p := .page }}
+{{- $up := strings.Repeat (sub (strings.Count "/" .here.RelPermalink) 1) "../" }}
 <article class="card">
   {{- with $p.Resources.GetMatch "card.*" }}
-  <div role="presentation" class="card-img" style="{{ printf "background-image:url(%q); background-color:%s;" .RelPermalink ($p.Params.card_bg | default "#fff") | safeCSS }}"></div>
+  <div role="presentation" class="card-img" style="{{ printf "background-image:url(%q); background-color:%s;" (print $up (strings.TrimPrefix "/" .RelPermalink)) ($p.Params.card_bg | default "#fff") | safeCSS }}"></div>
   {{- else }}
   <div class="card-placeholder"><span>{{ $p.Params.image_hint }}</span></div>
   {{- end }}
