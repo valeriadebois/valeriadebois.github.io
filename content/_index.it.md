@@ -1,14 +1,11 @@
 ---
 title: Home
 description: Biologa nutrizionista specializzata in nutrizione pediatrica e nella prevenzione e gestione delle patologie dismetaboliche.
-logo_alt: Valeria De Bois, biologa nutrizionista
 
 hero:
   lead: Biologa Nutrizionista specializzata in **nutrizione pediatrica** e nella prevenzione e gestione delle **patologie dismetaboliche**.
-  # A backslash at the end of a line starts a new line.
-  text: |-
-    Il mio lavoro nasce dalla convinzione che l'alimentazione non debba essere vissuta come un insieme di regole rigide, ma come un modo per prendersi cura di sé.\
-    Per questo accompagno le persone nella costruzione di abitudini alimentari sostenibili, attraverso percorsi personalizzati, equilibrati e adattabili alla vita quotidiana.
+  text: Elaboro percorsi nutrizionali personalizzati, costruiti sulle esigenze della persona, sullo stile di vita e sugli obiettivi di salute.
+  end_space: true
   # style: primary (filled) or ghost (outline)
   buttons:
     - label: Scrivimi
@@ -20,28 +17,24 @@ hero:
     - label: Leggi il blog
       page: /blog
       style: ghost
-  # icon: instagram, facebook, email or whatsapp
+  # icon: instagram, facebook, email or whatsapp. The addresses are in hugo.toml ([params]).
   social:
     - icon: instagram
       label: INSTAGRAM
-      url: https://www.instagram.com/food_4balance/
     - icon: facebook
       label: FACEBOOK
-      url: https://www.facebook.com/  # PLACEHOLDER: real Facebook page address still missing
     - icon: email
       label: EMAIL
-      url: mailto:nutrizionista.valeriadebois@gmail.com?subject=Nutrition Inquiry
     - icon: whatsapp
       label: WHATSAPP
-      url: https://wa.me/  # PLACEHOLDER: no phone number in the design here (Contatti has +39 349 079 8003)
 
 about:
   title: Chi sono
-  photo_alt: Ritratto di Valeria De Bois
-  lead: "Credo in un’idea semplice: mangiare sano non deve essere vissuto come un insieme di regole, ma come un modo per prendersi cura di sé."
-  paragraphs:
-    - "Il mio approccio guarda alla persona nella sua globalità: genetica, stile di vita, attività fisica e ambiente contano tanto quanto ciò che c’è nel piatto."
-    - "Il vero cambiamento passa dall’educazione alimentare: non regole imposte dall’esterno, ma strumenti che la persona impara a usare in autonomia, giorno dopo giorno."
+  lead: Nel mio lavoro considero l’alimentazione all’interno di un quadro più ampio, in cui **storia personale, stile di vita, attività fisica, condizioni di salute e contesto ambientale** contribuiscono a determinare i bisogni e le abitudini alimentari.
+  # A backslash at the end of a line starts a new line.
+  text: |-
+    Per questo ogni percorso parte dall’ascolto e dalla valutazione della persona e viene costruito in modo personalizzato, con un approccio basato sulle evidenze scientifiche e orientato alla prevenzione e alla salute.\
+    L’obiettivo del percorso è sviluppare una maggiore consapevolezza e autonomia nelle proprie scelte alimentari.
   more: Scopri di più →
 
 # The service cards come from the Servizi page.
@@ -56,6 +49,8 @@ blog:
 
 contact:
   title: Contatti
-  lead: Se hai bisogno di aiuto per costruire abitudini alimentari equilibrate e sostenibili, scrivimi!
+  lead: Se vuoi saperne di più o vuoi prenotare una consulenza, scrivimi!
+  # soft: dark grey text (#2A2521), as in the Italian design. Leave it out for black.
+  lead_tone: soft
   more: Vai ai contatti →
 ---

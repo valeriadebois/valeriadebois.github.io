@@ -7,11 +7,13 @@
     </div>
     <div class="hero-main">
       <div class="hero-logo">
-        {{ with resources.Get "img/logo_horizontal.png" }}<img src="{{ .RelPermalink }}" alt="{{ $p.logo_alt }}" width="340" height="173">{{ end }}
+        {{ with resources.Get "img/logo_horizontal.png" }}<img src="{{ .RelPermalink }}" alt="{{ T "logoAlt" }}" width="340" height="173">{{ end }}
       </div>
       <div class="hero-text">
         <p class="hero-lead">{{ $p.hero.lead | markdownify }}</p>
-        <p class="hero-p"><span>{{ $p.hero.text | markdownify }}</span></p>
+        <p class="hero-p">{{ $p.hero.text | markdownify | replaceRE `<br>\s+` "<br>" | safeHTML }}</p>
+        {{- /* end_space: the Italian design has an empty paragraph here. It adds 1 px under the text. */}}
+        {{- if $p.hero.end_space }}<p></p>{{ end }}
       </div>
       <div class="cta-row">
         {{- range $p.hero.buttons }}
@@ -21,10 +23,7 @@
       <div class="social-wrap">
         <div class="social-row">
           {{- range $p.hero.social }}
-          <a href="{{ .url }}"{{ if not (hasPrefix .url "mailto:") }} target="_blank" rel="noopener"{{ end }} class="social-link">
-            {{ partial "icon.html" (dict "name" .icon "size" "sm") }}
-            {{ .label }}
-          </a>
+          {{ partial "contact-link.html" (dict "icon" .icon "label" .label "size" "sm" "class" "social-link") }}
           {{- end }}
         </div>
       </div>
@@ -36,17 +35,18 @@
   <section class="block">
     <div class="block-head">
       <h2 class="block-title">{{ $p.about.title }}</h2>
+      <a href="{{ (site.GetPage "/chi-sono").RelPermalink }}" class="more-link">{{ $p.about.more }}</a>
     </div>
     <div class="home-about-grid">
-      {{ partial "portrait.html" (dict "alt" $p.about.photo_alt "class" "home-about-photo") }}
+      {{ partial "portrait.html" (dict "alt" (T "portraitAlt") "class" "home-about-photo") }}
       <div>
         <div class="home-prose">
-          <p class="home-prose-lead">{{ $p.about.lead }}</p>
-          {{- range $p.about.paragraphs }}
-          <p>{{ . }}</p>
-          {{- end }}
+          <div class="home-prose-lead">
+            <p class="home-about-p1">{{ $p.about.lead | markdownify }}</p>
+            {{- /* The two line breaks at the end are in the design: they add space under the text. */}}
+            <p class="home-about-p2">{{ $p.about.text | markdownify | replaceRE `<br>\s+` "<br>" | safeHTML }}<br><br></p>
+          </div>
         </div>
-        <a href="{{ (site.GetPage "/chi-sono").RelPermalink }}" class="more-link">{{ $p.about.more }}</a>
       </div>
     </div>
   </section>
@@ -89,13 +89,10 @@
   <section class="block">
     <div class="block-head">
       <h2 class="block-title">{{ $p.contact.title }}</h2>
+      <a href="{{ (site.GetPage "/contatti").RelPermalink }}" class="more-link">{{ $p.contact.more }}</a>
     </div>
-    <p class="home-lead-wide">{{ $p.contact.lead }}</p>
-    <div class="home-contact-grid">
-      <div>
-        <a href="{{ (site.GetPage "/contatti").RelPermalink }}" class="more-link">{{ $p.contact.more }}</a>
-      </div>
-    </div>
+    <p class="home-lead-wide{{ with $p.contact.lead_tone }} is-{{ . }}{{ end }}">{{ $p.contact.lead }}</p>
+    <div class="home-contact-grid"><div></div></div>
   </section>
 </main>
 {{ end }}
