@@ -402,7 +402,11 @@ span.lang-btn { cursor: default; }
   padding: 52px 0 10px;
 }
 .contact-intro { font-family: var(--serif); font-size: 20px; line-height: 1.55; color: var(--text); margin: 0; max-width: 46ch; }
-.contact-where { margin: 26px 0 10px; font-size: 16.5px; line-height: 1.6; }
+.modes { margin-top: 34px; display: flex; flex-direction: column; gap: 28px; }
+.mode-block { padding-top: 18px; border-top: 1px solid var(--line); }
+.mode-title { font-family: var(--disp); font-weight: 900; font-size: 20px; letter-spacing: -0.3px; color: var(--rosa); margin: 0 0 10px; }
+.mode-text { margin: 0; font-size: 16.5px; line-height: 1.6; }
+.contact-where { margin: 0 0 10px; font-size: 16.5px; line-height: 1.6; }
 .contact-where a { color: var(--rosa); font-weight: 700; }
 .place-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; }
 .place-list li {
@@ -474,6 +478,7 @@ span.lang-btn { cursor: default; }
 
   .contact-grid { display: block; padding: 14px 0 10px; }
   .contact-intro { font-size: 18px; }
+  .mode-title { font-size: 18px; }
   .contact-card { padding: 24px; margin-top: 32px; }
 }
 
