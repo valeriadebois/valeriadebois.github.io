@@ -1,9 +1,7 @@
-baseURL = 'https://valeriadebois.com/'
+baseURL = 'https://valeriadebois.github.io/'
 title = 'Valeria De Bois'
 defaultContentLanguage = 'it'
 defaultContentLanguageInSubdir = false
-# English is set up but turned off until the English pages exist.
-disableLanguages = ['en']
 disableKinds = ['taxonomy', 'term', 'rss']
 
 [languages]
@@ -15,6 +13,17 @@ disableKinds = ['taxonomy', 'term', 'rss']
     languageName = 'English'
     languageCode = 'en-GB'
     weight = 2
+
+# Links used in several pages. Email and WhatsApp go into the HTML only in base64:
+# assets/js/main.js puts them back in the browser, so bots that read the HTML do not find them.
+[params]
+  email = 'nutrizionista.valeriadebois@gmail.com'
+  email_subject = 'Nutrition Inquiry'
+  whatsapp = '393515846356'
+  whatsapp_label = '+39 351 584 6356'
+  instagram = 'https://www.instagram.com/food_4balance/'
+  facebook = 'https://www.facebook.com/p/Valeria-De-Bois-Biologa-Nutrizionista-61578852413446/'
+  vat = '02576450445'
 
 [markup.goldmark.parser.attribute]
   block = true
@@ -50,5 +59,31 @@ disableKinds = ['taxonomy', 'term', 'rss']
 [[languages.it.menus.main]]
   identifier = 'contact'
   name = 'Contatti'
+  pageRef = '/contatti'
+  weight = 50
+
+[[languages.en.menus.main]]
+  identifier = 'home'
+  name = 'Home'
+  pageRef = '/'
+  weight = 10
+[[languages.en.menus.main]]
+  identifier = 'about'
+  name = 'About'
+  pageRef = '/chi-sono'
+  weight = 20
+[[languages.en.menus.main]]
+  identifier = 'services'
+  name = 'Services'
+  pageRef = '/servizi'
+  weight = 30
+[[languages.en.menus.main]]
+  identifier = 'blog'
+  name = 'Blog'
+  pageRef = '/blog'
+  weight = 40
+[[languages.en.menus.main]]
+  identifier = 'contact'
+  name = 'Contact'
   pageRef = '/contatti'
   weight = 50

@@ -1,0 +1,10 @@
+# Short interface text, English.
+role: Biologist nutritionist
+backHome: "← Back to home"
+menu: Menu
+close: Close
+backBlog: "← Back to the blog"
+mins: "{{ . }} min read"
+legalAlbo: "Order of Biologists of Emilia Romagna and Marche no. 4906"
+portraitAlt: Portrait of Valeria De Bois
+logoAlt: Valeria De Bois, biologist nutritionist

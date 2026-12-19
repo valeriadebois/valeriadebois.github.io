@@ -1,0 +1,7 @@
+{{- /* Phone menu. It is at the end of the page, as in the design. assets/js/main.js opens it. */ -}}
+<div class="overlay" id="menu-overlay" hidden>
+  {{- range site.Menus.main }}
+  <a href="{{ .URL }}" class="overlay-link">{{ .Name }}</a>
+  {{- end }}
+  <button type="button" class="overlay-close">{{ T "close" }}</button>
+</div>

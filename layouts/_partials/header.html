@@ -13,10 +13,3 @@
     {{ T "menu" }}
   </button>
 </nav>
-
-<div class="overlay" id="menu-overlay" hidden>
-  {{- range site.Menus.main }}
-  <a href="{{ .URL }}" class="overlay-link">{{ .Name }}</a>
-  {{- end }}
-  <button type="button" class="overlay-close">{{ T "close" }}</button>
-</div>

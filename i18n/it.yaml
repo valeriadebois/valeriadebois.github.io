@@ -5,3 +5,6 @@ menu: Menu
 close: Chiudi
 backBlog: "← Torna al blog"
 mins: "{{ . }} min di lettura"
+legalAlbo: "Ordine dei Biologi dell’Emilia Romagna e Marche n. 4906"
+portraitAlt: Ritratto di Valeria De Bois
+logoAlt: Valeria De Bois, biologa nutrizionista

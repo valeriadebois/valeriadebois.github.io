@@ -113,6 +113,7 @@ body { margin: 0; }
   background: transparent;
   color: var(--muted);
   text-decoration: none;
+  text-align: center;
 }
 .lang-btn.is-active { background: var(--rosa); color: var(--on-rosa); }
 span.lang-btn { cursor: default; }
@@ -193,16 +194,15 @@ span.lang-btn { cursor: default; }
 /* ---------- Footer ---------- */
 
 .footer {
-  margin-top: 80px;
+  width: 1027px;
+  max-width: 100%;
+  height: 92px;
+  margin-top: 64px;
+  padding-top: 12px;
   border-top: 1px solid var(--line);
-  padding: 30px 0 44px;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: space-between;
-  gap: 18px;
+  box-sizing: content-box;
 }
-.footer-logo { width: 257px; height: 53px; }
+.footer-logo { width: 242px; height: 51px; }
 .footer-links { display: flex; gap: 18px; flex-wrap: wrap; justify-content: center; }
 .footer-link {
   font-family: var(--disp);
@@ -213,6 +213,23 @@ span.lang-btn { cursor: default; }
   color: var(--muted);
   text-decoration: none;
   cursor: pointer;
+}
+/* Pink strip under the footer. The shadow and the clip make it as wide as the window. */
+.footer-legal {
+  padding: 18px 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  text-align: center;
+  column-gap: 18px;
+  row-gap: 4px;
+  font-family: var(--disp);
+  font-size: 12px;
+  line-height: 1.5;
+  color: #FFFFFF;
+  background: var(--rosa);
+  box-shadow: 0 0 0 100vmax var(--rosa);
+  clip-path: inset(0 -100vmax);
 }
 
 @media (max-width: 939.98px) {
@@ -229,7 +246,7 @@ span.lang-btn { cursor: default; }
   .nav-links { display: none; }
   .nav-tail { position: absolute; top: 18px; right: 14px; }
   .menu-btn { display: inline-flex; }
-  .footer { margin-top: 48px; padding: 26px 0 40px; flex-direction: column; }
+  .footer-legal { padding: 16px 0; }
 }
 
 /* ---------- Shared pieces ---------- */

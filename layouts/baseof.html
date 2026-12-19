@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ site.Language.LanguageCode }}">
+<html lang="{{ site.Language.LanguageCode }}" data-lang="{{ site.Language.Lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -17,6 +17,14 @@
   <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
   {{- end }}
   <script>document.documentElement.classList.add('js');</script>
+  {{- if .IsHome }}
+  {{- /* Home only: if the visitor chose the other language with the IT / EN switch, go to that home. */}}
+  {{- /* The path is relative ("en/" or "../"), so it also works when the site is not at the root of a domain. */}}
+  {{- $up := strings.Repeat (sub (strings.Count "/" .RelPermalink) 1) "../" }}
+  {{- range .Translations }}
+  <script>try { if (localStorage.getItem('vdb_lang') === '{{ .Language.Lang }}') location.replace('{{ $up }}{{ strings.TrimPrefix "/" .RelPermalink }}'); } catch (e) {}</script>
+  {{- end }}
+  {{- end }}
 </head>
 <body>
   <div class="page">
@@ -28,6 +36,7 @@
       {{ block "main" . }}{{ end }}
       {{ partial "footer.html" . }}
     </div>
+    {{ partial "menu-overlay.html" . }}
   </div>
   {{- with resources.Get "js/main.js" | minify | fingerprint }}
   <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>

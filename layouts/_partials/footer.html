@@ -1,8 +1,13 @@
 <footer class="footer">
-  <img src="{{ (resources.Get "img/logo_row.png" | fingerprint).RelPermalink }}" alt="Valeria De Bois, biologa nutrizionista" class="footer-logo" width="257" height="53">
+  <img src="{{ (resources.Get "img/logo_row.png" | fingerprint).RelPermalink }}" alt="{{ T "logoAlt" }}" class="footer-logo" width="242" height="51">
   <div class="footer-links">
     {{- range site.Menus.main }}{{ if ne .Identifier "home" }}
     <a href="{{ .URL }}" class="footer-link">{{ .Name }}</a>
     {{- end }}{{ end }}
   </div>
 </footer>
+<div class="footer-legal">
+  <span>© {{ now.Year }} {{ site.Title }}</span>
+  <span>{{ T "legalAlbo" }}</span>
+  <span>P. IVA {{ site.Params.vat }}</span>
+</div>

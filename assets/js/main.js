@@ -26,3 +26,25 @@
   }, { threshold: 0.18 });
   obs.observe(section);
 })();
+
+// Email and WhatsApp: the HTML has the link and the text only in base64 (data-h, data-t),
+// so bots that read the HTML do not find the address or the number. Put them back here.
+(function () {
+  document.querySelectorAll('[data-h]').forEach(function (a) {
+    a.href = atob(a.getAttribute('data-h'));
+    if (a.hasAttribute('data-blank')) { a.target = '_blank'; a.rel = 'noopener'; }
+  });
+  document.querySelectorAll('[data-t]').forEach(function (el) {
+    el.textContent = atob(el.getAttribute('data-t'));
+  });
+})();
+
+// IT / EN: remember the language of the page the visitor reads, and the one they pick
+// in the switch. The home page reads it (see baseof.html) and opens in that language.
+(function () {
+  function save(lang) { try { localStorage.setItem('vdb_lang', lang); } catch (e) {} }
+  save(document.documentElement.getAttribute('data-lang'));
+  document.querySelectorAll('.lang-btn[hreflang]').forEach(function (a) {
+    a.addEventListener('click', function () { save(a.getAttribute('hreflang')); });
+  });
+})();

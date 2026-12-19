@@ -1,0 +1,26 @@
+{{- /* One contact link with its icon. Call with (dict "icon" "email" "label" "EMAIL" "size" "sm" "class" "social-link").
+     icon: instagram, facebook, email or whatsapp. The address comes from [params] in hugo.toml.
+     Email and WhatsApp: href (and the label, when it is empty) go out in base64 in data-h and data-t.
+     assets/js/main.js turns them back into a working link, so the address and the number are
+     never in plain text in the HTML. */ -}}
+{{- $p := site.Params }}
+{{- $icon := .icon }}
+{{- $label := .label }}
+{{- if eq $icon "email" }}
+{{- $href := printf "mailto:%s?subject=%s" $p.email (replace $p.email_subject " " "%20") }}
+<a data-h="{{ base64Encode $href }}" class="{{ .class }}">
+  {{ partial "icon.html" (dict "name" $icon "size" .size) }}
+  {{ with $label }}{{ . }}{{ else }}<span data-t="{{ base64Encode $p.email }}">Email</span>{{ end }}
+</a>
+{{- else if eq $icon "whatsapp" }}
+{{- $href := printf "https://wa.me/%s" $p.whatsapp }}
+<a data-h="{{ base64Encode $href }}" data-blank class="{{ .class }}">
+  {{ partial "icon.html" (dict "name" $icon "size" .size) }}
+  {{ with $label }}{{ . }}{{ else }}<span data-t="{{ base64Encode $p.whatsapp_label }}">WhatsApp</span>{{ end }}
+</a>
+{{- else }}
+<a href="{{ index $p $icon }}" target="_blank" rel="noopener" class="{{ .class }}">
+  {{ partial "icon.html" (dict "name" $icon "size" .size) }}
+  {{ $label }}
+</a>
+{{- end }}
