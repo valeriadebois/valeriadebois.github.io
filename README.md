@@ -12,21 +12,36 @@ Open http://localhost:1313/.
 
 ## Where the text lives
 
+Each page has an Italian file (`.it.md`) and an English file (`.en.md`) side by side.
+
 | Page | File |
 |---|---|
-| Home | `content/_index.it.md` |
-| Chi sono | `content/chi-sono.it.md` |
-| Servizi (also the cards on Home) | `content/servizi.it.md` |
-| Contatti | `content/contatti.it.md` |
-| Blog sections | `content/blog/_index.it.md` |
-| One article | `content/blog/<name>/index.it.md` |
+| Home | `content/_index.it.md`, `content/_index.en.md` |
+| Chi sono / About | `content/chi-sono.it.md`, `content/chi-sono.en.md` |
+| Servizi / Services (also the cards on Home) | `content/servizi.it.md`, `content/servizi.en.md` |
+| Contatti / Contact | `content/contatti.it.md`, `content/contatti.en.md` |
+| Blog sections | `content/blog/_index.it.md`, `content/blog/_index.en.md` |
+| One article | `content/blog/<name>/index.it.md`, `content/blog/<name>/index.en.md` |
+| Email, WhatsApp, Instagram, Facebook, P. IVA | `hugo.toml` (`[params]`) |
 | Nav and footer labels | `hugo.toml` (menus) |
-| Short labels (buttons, "min di lettura") | `i18n/it.yaml` |
+| Short labels (buttons, "min di lettura", footer strip) | `i18n/it.yaml`, `i18n/en.yaml` |
+
+The English URL comes from `slug` in the `.en.md` file, for example `slug: about` gives `/en/about/`.
+
+Email and WhatsApp are never written in plain text in the HTML. The pages carry them in base64,
+and `assets/js/main.js` turns them back into working links in the browser. To check a build:
+
+```bash
+hugo --minify && grep -rl -e gmail -e 3515846356 -e "351 584" public
+```
+
+No output means the address and the number are hidden.
 
 ## Add an article
 
 1. Copy a folder in `content/blog/`, for example `content/blog/food-noise/`, and rename it. The folder name is the URL.
 2. In `index.it.md`, change `title`, `summary`, `mins`, `blog_section` (1, 2 or 3) and `weight` (order inside the section).
+   Do the same in `index.en.md`, and set its English `slug`.
 3. Replace `card.png` (or `card.jpg`) with the card image. `card_bg` is the color around it.
 4. To show it on Home, give it `home: 1`, `2` or `3`, and remove that number from the article that had it.
 
@@ -35,8 +50,19 @@ Open http://localhost:1313/.
 A push to `main` builds the site and publishes it with GitHub Actions (`.github/workflows/hugo.yaml`).
 In GitHub, Settings → Pages → Source must be "GitHub Actions".
 
-## English
+## Domain
 
-English is set up in `hugo.toml` but turned off (`disableLanguages`). To add a page in English, create
-the same file with `.en.md` (for example `content/chi-sono.en.md` with `translationKey` or a matching name),
-add `i18n/en.yaml` and the English menus, then remove `en` from `disableLanguages`.
+The site is served at https://valeriadebois.github.io/ (`baseURL` in `hugo.toml`).
+The GitHub Actions build sets the address from the Pages settings, so it follows the domain by itself.
+When valeriadebois.com is bought:
+
+1. In `hugo.toml`, set `baseURL = 'https://valeriadebois.com/'`.
+2. Add the file `static/CNAME` with one line: `valeriadebois.com`.
+3. At the domain registrar, add the DNS records for GitHub Pages
+   (https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site).
+4. In GitHub, Settings → Pages → Custom domain: enter `valeriadebois.com`, then tick "Enforce HTTPS".
+
+## Design check
+
+`design-check/README.md` explains how to compare the site with the design export in `design-export/`.
+Both folders stay on this computer only (`.gitignore`).
