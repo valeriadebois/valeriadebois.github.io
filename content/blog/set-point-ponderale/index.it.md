@@ -64,5 +64,3 @@ In quest’ottica, il percorso nutrizionale non dovrebbe avere come obiettivo il
 Il successo di un percorso, infatti, non coincide necessariamente con un determinato peso corporeo, ma con l’evoluzione delle abitudini alimentari, del livello di attività fisica, dei parametri clinici e della relazione con il proprio corpo. Riconoscere che esiste una naturale variabilità tra individui non significa rinunciare alla salute, ma accettare che il benessere non possa essere ridotto a un unico modello corporeo valido per tutti.
 
 Per questo motivo è utile spostare l’attenzione dal numero sulla bilancia a una visione più ampia e più realistica, che includa la salute metabolica, la qualità dello stile di vita e la sostenibilità dei cambiamenti nel tempo.
-
-2\. **RAPPORTO CON IL CIBO E PESO CORPOREO**

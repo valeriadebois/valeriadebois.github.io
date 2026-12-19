@@ -4,7 +4,7 @@ summary: "Uno degli schemi mentali più comuni quando si parla di alimentazione 
 blog_section: 2
 weight: 23
 mins: 3
-card_bg: "#0F94A8"
+card_bg: "#0097B2"
 ---
 
 Uno degli schemi mentali più comuni quando si parla di alimentazione è il pensiero “tutto o nulla”. È quel modo di ragionare per cui un percorso nutrizionale viene vissuto come qualcosa che deve essere perfetto, senza deviazioni, oppure come completamente fallito. All’interno di questa logica non esistono sfumature: si è “bravi” se si segue tutto alla lettera e si è “sbagliati” anche solo per una piccola deviazione.
@@ -26,5 +26,3 @@ Liberarsi dal pensiero tutto o nulla non significa perdere controllo o “lascia
 In quest’ottica,  un percorso alimentare efficace dovrebbe avere come obiettivo principale quello di insegnare a riconoscere i segnali del proprio corpo, a costruire pasti equilibrati e soprattutto a sviluppare autonomia nelle scelte quotidiane, anche fuori casa. Mangiare in un ristorante, durante un aperitivo o in una mensa non dovrebbe diventare fonte di ansia, ma un contesto in cui applicare in modo flessibile ciò che si è imparato. Il punto centrale è proprio questo: trasformare l’alimentazione da un insieme di regole esterne da seguire in modo rigido, a una competenza interna che la persona è in grado di utilizzare nelle diverse situazioni della vita reale. Questo cambiamento richiede tempo, ma è ciò che rende un percorso realmente sostenibile. Non si tratta più di “resistere” o “essere perfetti”, ma di saper adattare le proprie scelte senza perdere l’equilibrio complessivo.
 
 Quando si sviluppa questo tipo di flessibilità, anche gli imprevisti perdono il loro peso emotivo. Un pasto più abbondante, una cena fuori o una giornata diversa dal solito non vengono più interpretati come errori, ma come parte naturale di un’alimentazione varia. Questo riduce il senso di colpa, diminuisce la tendenza alle compensazioni e permette una maggiore stabilità nel lungo periodo.
-
-3\. **EDUCAZIONE ALIMENTARE E FAMIGLIA**

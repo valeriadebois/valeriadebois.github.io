@@ -4,7 +4,7 @@ summary: "Si parla spesso dei rischi per la salute e degli stili di vita, ma mol
 blog_section: 2
 weight: 21
 mins: 5
-card_bg: "#7A9598"
+card_bg: "#759194"
 ---
 
 L'obesità è una delle condizioni di salute più discusse degli ultimi decenni. Se ne parla spesso in relazione ai rischi per la salute, alla prevenzione e agli stili di vita, ma molto meno frequentemente si affronta un altro aspetto che accompagna molte persone che convivono con l'eccesso di peso: lo stigma.
