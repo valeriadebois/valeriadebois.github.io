@@ -2,7 +2,7 @@
 title: Servizi
 layout: services
 description: Nutrizione in età evolutiva, nutrizione e patologie dismetaboliche, educazione alimentare.
-# color: olive, rosa or ochre
+# color: olive, rosa or ochre. The blurb shows on Home, the items on the Servizi page.
 services:
   - title: Nutrizione in età evolutiva
     color: olive
@@ -22,11 +22,11 @@ services:
     items:
       - Insulino-resistenza
       - Dislipidemie
-      - Diabete di tipo 2
+      - Diabete di tipo 1 e 2
       - Sovrappeso e obesità
       - Sindrome metabolica
       - Sindrome Ovarica Poliendocrina Metabolica (PMOS)
-      - Lipedema
+      - Lipedema e Linfedema
   - title: Educazione alimentare
     color: ochre
     blurb: Aiuto le persone a migliorare la propria alimentazione e il rapporto con il cibo, anche senza una patologia o un obiettivo di peso.
@@ -36,7 +36,7 @@ services:
       - Spesa, etichette e organizzazione settimanale
       - Scelte fuori casa e occasioni conviviali
       - Pensiero "tutto o nulla" e food noise
-      - Rapporto con il corpo, senza giudizio
+      - Rapporto con il cibo, il proprio corpo e il peso corporeo
 cta_image_alt: "Illustrazione: frutta e verdura in equilibrio su una bilancia con un uovo"
 cta_text: Non sai in quale percorso rientri? Scrivimi e ne parliamo insieme.
 cta_label: Scrivimi

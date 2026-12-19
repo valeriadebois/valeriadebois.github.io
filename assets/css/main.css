@@ -354,22 +354,29 @@ span.lang-btn { cursor: default; }
 .svc-title {
   font-family: var(--disp);
   font-weight: 900;
-  font-size: 19px;
-  line-height: 1.22;
-  letter-spacing: -0.3px;
+  font-size: 24px;
+  line-height: 1.18;
+  letter-spacing: -0.5px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   margin: 0 0 12px;
   color: var(--c);
   text-wrap: pretty;
   min-height: 2.44em;
 }
 .svc-blurb { font-size: 15.5px; line-height: 1.6; color: var(--text-soft); margin: 0; text-wrap: pretty; }
-.svc-list { list-style: none; padding: 0; margin: 16px 0 0; display: flex; flex-direction: column; gap: 8px; }
-.svc-list li {
-  font-size: 16px;
-  line-height: 1.5;
-  padding-left: 18px;
-  background: linear-gradient(var(--c), var(--c)) no-repeat 0 0.68em / 8px 2px;
+.svc-list {
+  list-style: none;
+  padding: 22px 0 0;
+  margin: 6px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-top: 1px solid var(--c);
 }
+.svc-list li { font-size: 16px; line-height: 1.5; text-align: center; text-wrap: balance; margin: 0 0 8px; }
 .svc-foot {
   display: flex;
   flex-direction: row;
@@ -461,7 +468,7 @@ span.lang-btn { cursor: default; }
   .svc-head { max-width: none; text-align: center; margin: 0 0 26px; }
   .svc-grid { display: flex; flex-direction: column; gap: 18px; }
   .svc-card { padding: 20px 20px 18px; }
-  .svc-title { font-size: 18px; min-height: 0; }
+  .svc-title { font-size: 22px; min-height: 0; }
   .svc-blurb { font-size: 15px; }
   .svc-foot { flex-direction: column; margin: 28px 0 0; padding: 24px 22px; text-align: center; }
 
