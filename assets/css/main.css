@@ -22,7 +22,6 @@
   --r-big: 6px;
   --sans: 'Karla', system-ui, sans-serif;
   --disp: 'Nunito', sans-serif;
-  --serif: 'Cardo', Georgia, serif;
 }
 
 body { margin: 0; }
@@ -323,10 +322,10 @@ span.lang-btn { cursor: default; }
   box-sizing: border-box;
 }
 .edu-name { font-family: var(--disp); font-size: 13.5px; font-weight: 800; line-height: 1.45; color: var(--ink); }
-.edu-place { font-family: var(--serif); font-style: italic; font-size: 15px; color: var(--muted); }
+.edu-place { font-family: var(--sans); font-style: italic; font-size: 15px; color: var(--muted); }
 
 .prose { font-size: 17px; line-height: 1.72; color: var(--text); max-width: 66ch; text-wrap: pretty; }
-.prose .prose-lead { text-align: justify; font-family: Cardo; font-size: 19px; }
+.prose .prose-lead { text-align: justify; font-family: var(--sans); font-size: 19px; }
 .prose-text { margin: 0 0 14px; }
 .prose-text p { color: #0C0C0C; text-align: justify; }
 .prose-text p + p { color: #040404; }
@@ -390,7 +389,7 @@ span.lang-btn { cursor: default; }
   text-align: left;
 }
 .svc-foot img { width: 56px; height: auto; display: block; }
-.svc-foot p { font-family: Karla; }
+.svc-foot p { font-family: var(--sans); }
 
 /* ---------- Contatti ---------- */
 
@@ -401,7 +400,7 @@ span.lang-btn { cursor: default; }
   align-items: start;
   padding: 52px 0 10px;
 }
-.contact-intro { font-family: var(--serif); font-size: 20px; line-height: 1.55; color: var(--text); margin: 0; max-width: 46ch; }
+.contact-intro { font-family: var(--sans); font-size: 20px; line-height: 1.55; color: var(--text); margin: 0; max-width: 46ch; }
 .modes { margin-top: 34px; display: flex; flex-direction: column; gap: 28px; }
 .mode-block { padding-top: 18px; border-top: 1px solid var(--line); }
 .mode-title { font-family: var(--disp); font-weight: 900; font-size: 20px; letter-spacing: -0.3px; color: var(--rosa); margin: 0 0 10px; }
@@ -543,7 +542,7 @@ span.lang-btn { cursor: default; }
   line-clamp: 3;
   overflow: hidden;
 }
-.card-mins { font-family: var(--serif); font-style: italic; font-size: 13.5px; color: var(--muted); margin: auto 0 0; padding-top: 6px; text-align: left; }
+.card-mins { font-family: var(--sans); font-style: italic; font-size: 13.5px; color: var(--muted); margin: auto 0 0; padding-top: 6px; text-align: left; }
 .card-meta {
   font-family: var(--disp);
   font-weight: 800;
@@ -664,7 +663,7 @@ span.lang-btn { cursor: default; }
   margin: 0 auto 26px;
   text-wrap: pretty;
 }
-.hero-lead { margin: 0 0 14px; font-family: Cardo; font-size: 20px; }
+.hero-lead { margin: 0 0 14px; font-family: var(--sans); font-size: 20px; }
 .hero-p { color: #141313; font-size: 17px; }
 .cta-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 0 0 30px; }
 .social-wrap { text-align: center; width: 100%; }
@@ -712,7 +711,7 @@ span.lang-btn { cursor: default; }
 .home-about-photo { width: 100%; height: auto; aspect-ratio: 1 / 1; border-radius: 50%; object-fit: cover; display: block; }
 .home-prose { font-size: 16.5px; line-height: 1.7; color: var(--text); max-width: 64ch; text-wrap: pretty; margin: 0 0 6px; }
 .home-prose .home-prose-lead {
-  font-family: var(--serif);
+  font-family: var(--sans);
   font-size: 20px;
   line-height: 1.5;
   margin: 0 0 14px;
@@ -745,7 +744,7 @@ span.lang-btn { cursor: default; }
 .js .is-revealed .reveal { opacity: 1; transform: translateY(0); }
 
 .home-lead-wide {
-  font-family: var(--serif);
+  font-family: var(--sans);
   font-size: 20px;
   line-height: 1.5;
   margin: 0 0 22px;
@@ -753,8 +752,8 @@ span.lang-btn { cursor: default; }
   max-width: none;
   text-wrap: pretty;
 }
-.home-about-p1 { color: #0D0D0D; font-size: 20px; font-family: Cardo; max-width: 700px; text-align: justify; }
-.home-about-p2 { color: #161515; font-size: 18px; font-family: Karla; max-width: 699px; text-align: justify; }
+.home-about-p1 { color: #0D0D0D; font-size: 20px; font-family: var(--sans); max-width: 700px; text-align: justify; }
+.home-about-p2 { color: #161515; font-size: 18px; font-family: var(--sans); max-width: 699px; text-align: justify; }
 .home-lead-wide.is-soft { color: var(--text); }
 .home-contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 4vw, 56px); align-items: start; }
 
