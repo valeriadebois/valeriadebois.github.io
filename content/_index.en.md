@@ -29,11 +29,8 @@ hero:
 
 about:
   title: About me
-  lead: In my work I look at diet within a broader picture, in which **personal history, lifestyle, physical activity, health conditions and environment** all help shape a person’s needs and eating habits.
-  # A backslash at the end of a line starts a new line.
-  text: |-
-    This is why every plan starts from listening to and assessing the person, and is built in a personalised way, with an evidence-based approach focused on prevention and health.\
-    The goal is to develop greater awareness and autonomy in your own food choices.
+  lead: In my work I look at diet within a broader picture. Personal history, lifestyle and health conditions shape the needs and eating habits of each of us.
+  text: Every plan starts from listening to and assessing the person, is tailored to them, and aims to build greater awareness and autonomy in their own food choices.
   more: Read more →
 
 # The service cards come from the Services page.

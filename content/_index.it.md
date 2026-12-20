@@ -30,11 +30,8 @@ hero:
 
 about:
   title: Chi sono
-  lead: Nel mio lavoro considero l’alimentazione all’interno di un quadro più ampio, in cui **storia personale, stile di vita, attività fisica, condizioni di salute e contesto ambientale** contribuiscono a determinare i bisogni e le abitudini alimentari.
-  # A backslash at the end of a line starts a new line.
-  text: |-
-    Per questo ogni percorso parte dall’ascolto e dalla valutazione della persona e viene costruito in modo personalizzato, con un approccio basato sulle evidenze scientifiche e orientato alla prevenzione e alla salute.\
-    L’obiettivo del percorso è sviluppare una maggiore consapevolezza e autonomia nelle proprie scelte alimentari.
+  lead: Nel mio lavoro considero l’alimentazione all’interno di un quadro più ampio. Storia personale, stile di vita e condizioni di salute determinano i bisogni e le abitudini alimentari di ognuno di noi.
+  text: Ogni percorso parte dall’ascolto e dalla valutazione della persona, viene costruito su misura ed ha come obiettivo lo sviluppo di maggiore consapevolezza e autonomia nelle proprie scelte alimentari.
   more: Scopri di più →
 
 # The service cards come from the Servizi page.
