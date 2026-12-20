@@ -19,7 +19,7 @@ services:
       - Adolescence
   - title: Nutrition and dysmetabolic conditions
     color: rosa
-    blurb: I work on the prevention and management of various metabolic conditions, such as type 2 diabetes, Polyendocrine Metabolic Ovarian Syndrome (PMOS) and metabolic syndrome.
+    blurb: I work on the prevention and management of various metabolic conditions, such as type 2 diabetes, PMOS and metabolic syndrome.
     items:
       - Insulin resistance
       - Dyslipidaemia

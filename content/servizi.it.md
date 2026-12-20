@@ -18,7 +18,7 @@ services:
       - Adolescenza
   - title: Nutrizione e patologie dismetaboliche
     color: rosa
-    blurb: Mi occupo della prevenzione e della gestione di diverse condizioni metaboliche, come il diabete di tipo 2, la Sindrome Ovarica Poliendocrina Metabolica (PMOS) e la sindrome metabolica.
+    blurb: Mi occupo della prevenzione e della gestione di diverse condizioni metaboliche, come il diabete di tipo 2, PMOS e sindrome metabolica.
     items:
       - Insulino-resistenza
       - Dislipidemie

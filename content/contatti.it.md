@@ -24,7 +24,7 @@ card_title: Dove contattarmi
 # For email and whatsapp, no label means the address or the number is shown.
 contacts:
   - icon: instagram
-    label: "@food_4balance"
+    label: "@nutrizionista.valeriadebois"
   - icon: email
   - icon: whatsapp
   - icon: facebook

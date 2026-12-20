@@ -7,6 +7,10 @@
   {{- with .Description | default .Summary }}
   <meta name="description" content="{{ . | plainify | truncate 160 }}">
   {{- end }}
+  {{- /* Tab icon: the avocado from the logo. The PNG files are for browsers without SVG icons and for the iPhone home screen. */}}
+  <link rel="icon" href="{{ "favicon-32.png" | relURL }}" type="image/png" sizes="32x32">
+  <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
   {{- range .AllTranslations }}
   <link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}">
   {{- end }}

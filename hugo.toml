@@ -21,7 +21,7 @@ disableKinds = ['taxonomy', 'term', 'rss']
   email_subject = 'Nutrition Inquiry'
   whatsapp = '393515846356'
   whatsapp_label = '+39 351 584 6356'
-  instagram = 'https://www.instagram.com/food_4balance/'
+  instagram = 'https://www.instagram.com/nutrizionista.valeriadebois/'
   facebook = 'https://www.facebook.com/p/Valeria-De-Bois-Biologa-Nutrizionista-61578852413446/'
   vat = '02576450445'
 
