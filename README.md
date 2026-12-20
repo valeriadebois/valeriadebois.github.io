@@ -55,15 +55,19 @@ In GitHub, Settings → Pages → Source must be "GitHub Actions".
 
 ## Domain
 
-The site is served at https://valeriadebois.github.io/ (`baseURL` in `hugo.toml`).
-The GitHub Actions build sets the address from the Pages settings, so it follows the domain by itself.
-When valeriadebois.com is bought:
+The site is served at https://valeriadebois.com/ (`baseURL` in `hugo.toml`).
+The domain is registered on Cloudflare, in Valeria's account.
+The GitHub Actions build sets the address from the Pages settings (Settings → Pages → Custom domain),
+so the build follows the domain by itself.
+The repo has no `static/CNAME` file: GitHub ignores it when a custom workflow publishes the site.
 
-1. In `hugo.toml`, set `baseURL = 'https://valeriadebois.com/'`.
-2. Add the file `static/CNAME` with one line: `valeriadebois.com`.
-3. At the domain registrar, add the DNS records for GitHub Pages
-   (https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site).
-4. In GitHub, Settings → Pages → Custom domain: enter `valeriadebois.com`, then tick "Enforce HTTPS".
+DNS records on Cloudflare, all "DNS only" (grey cloud), so GitHub can issue the HTTPS certificate:
+
+| Type | Name | Value |
+|------|------|-------|
+| A | `@` | `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` (one record each) |
+| CNAME | `www` | `valeriadebois.github.io` |
+| TXT | `_github-pages-challenge-valeriadebois` | value from GitHub, keeps the domain verified |
 
 ## Design check
 
