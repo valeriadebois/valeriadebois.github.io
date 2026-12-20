@@ -694,14 +694,14 @@ span.lang-btn { cursor: default; }
 
 .home-about-grid { display: grid; grid-template-columns: 200px 1fr; gap: clamp(28px, 4vw, 52px); align-items: start; }
 .home-about-photo { width: 100%; height: auto; aspect-ratio: 1 / 1; border-radius: 50%; object-fit: cover; display: block; }
-.home-prose { font-size: 16.5px; line-height: 1.7; color: var(--text); max-width: 64ch; text-wrap: pretty; margin: 0 0 6px; }
+.home-prose { font-size: 16.5px; line-height: 1.7; color: var(--text); max-width: none; text-wrap: pretty; margin: 0 0 6px; }
 .home-prose .home-prose-lead {
   font-family: var(--sans);
   font-size: 20px;
   line-height: 1.5;
   margin: 0 0 14px;
   color: var(--ink);
-  max-width: 48ch;
+  max-width: none;
   text-wrap: pretty;
 }
 
@@ -737,8 +737,9 @@ span.lang-btn { cursor: default; }
   max-width: none;
   text-wrap: pretty;
 }
-.home-about-p1 { color: #0D0D0D; font-size: 20px; font-family: var(--sans); max-width: 700px; text-align: justify; }
-.home-about-p2 { color: #161515; font-size: 18px; font-family: var(--sans); max-width: 699px; text-align: justify; }
+/* Both paragraphs take the size of .home-prose-lead: 20px, 18px on phones. */
+.home-about-p1 { color: #0D0D0D; font-size: inherit; font-family: var(--sans); text-align: justify; }
+.home-about-p2 { color: #161515; font-size: inherit; font-family: var(--sans); text-align: justify; }
 .home-lead-wide.is-soft { color: var(--text); }
 
 @media (max-width: 939.98px) {
