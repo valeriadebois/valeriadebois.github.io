@@ -438,24 +438,9 @@ span.lang-btn { cursor: default; }
   word-break: break-word;
 }
 
-.icon { display: block; flex: 0 0 auto; }
+.icon { display: block; flex: 0 0 auto; color: var(--rosa); }
 .icon--lg { width: 22px; height: 22px; }
 .icon--sm { width: 19px; height: 19px; }
-.icon--sm.icon--ig { width: 18px; height: 18px; }
-.icon-fb {
-  box-sizing: border-box;
-  border: 2px solid var(--rosa);
-  color: var(--rosa);
-  font-family: var(--disp);
-  font-weight: 900;
-  line-height: 1;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex: 0 0 auto;
-}
-.icon-fb--lg { width: 22px; height: 22px; border-radius: 6px; font-size: 14px; }
-.icon-fb--sm { width: 19px; height: 19px; border-radius: 5px; font-size: 12px; }
 
 @media (max-width: 939.98px) {
   .page-title { font-size: 30px; }
