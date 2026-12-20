@@ -44,7 +44,8 @@ No output means the address and the number are hidden.
 1. Copy a folder in `content/blog/`, for example `content/blog/food-noise/`, and rename it. The folder name is the URL.
 2. In `index.it.md`, change `title`, `summary`, `mins`, `blog_section` (1, 2 or 3) and `weight` (order inside the section).
    Do the same in `index.en.md`, and set its English `slug`.
-3. Replace `card.png` (or `card.jpg`) with the card image. `card_bg` is the color around it.
+3. Replace `card.png` (or `card.jpg`) with the card image. Every article needs one: without it the card has no picture.
+   `card_bg` is the color around it.
 4. To show it on Home, give it `home: 1`, `2` or `3`, and remove that number from the article that had it.
 
 ## Publish
