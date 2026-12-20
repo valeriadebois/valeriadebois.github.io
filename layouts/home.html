@@ -11,7 +11,9 @@
       </div>
       <div class="hero-text">
         <p class="hero-lead">{{ $p.hero.lead | markdownify }}</p>
-        <p class="hero-p">{{ $p.hero.text | markdownify | replaceRE `<br>\s+` "<br>" | safeHTML }}</p>
+        {{- with $p.hero.text }}
+        <p class="hero-p">{{ . | markdownify | replaceRE `<br>\s+` "<br>" | safeHTML }}</p>
+        {{- end }}
         {{- /* end_space: the Italian design has an empty paragraph here. It adds 1 px under the text. */}}
         {{- if $p.hero.end_space }}<p></p>{{ end }}
       </div>

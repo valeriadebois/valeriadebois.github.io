@@ -4,7 +4,6 @@ description: Biologa nutrizionista specializzata in nutrizione pediatrica e nell
 
 hero:
   lead: Biologa Nutrizionista specializzata in **nutrizione pediatrica** e nella prevenzione e gestione delle **patologie dismetaboliche**.
-  text: Elaboro percorsi nutrizionali personalizzati, costruiti sulle esigenze della persona, sullo stile di vita e sugli obiettivi di salute.
   end_space: true
   # style: primary (filled) or ghost (outline)
   buttons:

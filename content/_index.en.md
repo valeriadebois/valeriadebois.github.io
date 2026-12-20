@@ -4,7 +4,6 @@ description: Biologist nutritionist specialising in paediatric nutrition and in 
 
 hero:
   lead: Biologist Nutritionist specialising in **paediatric nutrition** and in the prevention and management of **dysmetabolic conditions**.
-  text: I design personalised nutrition plans, built around each person’s needs, lifestyle and health goals.
   # style: primary (filled) or ghost (outline)
   buttons:
     - label: Write to me
