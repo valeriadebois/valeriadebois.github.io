@@ -19,13 +19,13 @@ hero:
   # icon: instagram, facebook, email or whatsapp. The addresses are in hugo.toml ([params]).
   social:
     - icon: instagram
-      label: INSTAGRAM
+      label: Instagram
     - icon: facebook
-      label: FACEBOOK
+      label: Facebook
     - icon: email
-      label: EMAIL
+      label: Email
     - icon: whatsapp
-      label: WHATSAPP
+      label: WhatsApp
 
 about:
   title: About me

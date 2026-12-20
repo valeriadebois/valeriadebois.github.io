@@ -57,7 +57,7 @@ One of the most interesting aspects of baby-led weaning concerns its potential t
 
 Weaning is much more than the introduction of new foods: it is the beginning of the child’s relationship with food. Whether you choose traditional weaning, baby-led weaning or something in between, what really matters is offering an adequate, varied and safe diet, respecting the child’s signals and fostering a positive atmosphere at mealtimes. The goal is not to find the perfect method, but to accompany the child in discovering food with awareness, gradualness and serenity. Every family has different needs, just as every child has their own timing and way of learning. For this reason the best approach is often the one that manages to combine scientific evidence, family serenity and respect for individual development.
 
-## The most common myths:
+## The most common myths
 
 ### "With baby-led weaning the child eats whatever they want"
 

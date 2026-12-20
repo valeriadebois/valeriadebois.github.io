@@ -25,7 +25,7 @@ Il peso corporeo non è determinato da un singolo fattore. La sua regolazione di
 
 Anche le abitudini costruite durante l'infanzia e l'adolescenza possono avere un ruolo importante. I primi anni di vita rappresentano infatti una fase particolarmente sensibile per lo sviluppo dei meccanismi che regolano fame, sazietà, comportamento alimentare e metabolismo energetico. Le modalità con cui si impara a mangiare, il contesto familiare, il livello di attività fisica e l'esposizione a determinati modelli alimentari possono contribuire, insieme a molti altri fattori, a influenzare la regolazione del peso nel corso della vita.
 
-Per questo motivo persone diverse possono tendere naturalmente a stabilizzarsi a pesi differenti pur seguendo stili di vita molto simili. Non esiste quindi un unico peso ideale valido per tutti, ma una variabilità individuale che riflette la complessità dei meccanismi biologici che regolano il peso corporeo e  che deve essere considerata quando si parla di salute e composizione corporea.
+Per questo motivo persone diverse possono tendere naturalmente a stabilizzarsi a pesi differenti pur seguendo stili di vita molto simili. Non esiste quindi un unico peso ideale valido per tutti, ma una variabilità individuale che riflette la complessità dei meccanismi biologici che regolano il peso corporeo e che deve essere considerata quando si parla di salute e composizione corporea.
 
 ## Perché dimagrire diventa più difficile nel tempo?
 

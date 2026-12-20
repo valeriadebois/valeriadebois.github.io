@@ -35,7 +35,7 @@ disableKinds = ['taxonomy', 'term', 'rss']
 [markup.goldmark.extensions.typographer]
   disable = true
 
-# Nav and footer links, in the design's order. Labels are shown in capitals.
+# Nav and footer links, in the design's order.
 [[languages.it.menus.main]]
   identifier = 'home'
   name = 'Home'

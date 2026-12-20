@@ -94,6 +94,6 @@ Nel caso dell’insulino-resistenza, l’obiettivo non è intervenire con soluzi
 
 Nella maggior parte dei casi sì. Attraverso modifiche dello stile di vita, come un'alimentazione equilibrata, una regolare attività fisica, un sonno adeguato e una corretta gestione dello stress, è possibile migliorare significativamente la sensibilità all'insulina.
 
-Per questo motivo una diagnosi precoce è importante: intervenire tempestivamente può ridurre il rischio di complicanze future e contribuire a preservare la salute metabolica nel lungo periodo. Nel caso dell’insulino-resistenza, l’obiettivo non è intervenire con soluzioni drastiche e temporanee, ma costruire nel tempo uno stile di vita equilibrato che integri alimentazione consapevole e movimento regolare.
+Per questo motivo una diagnosi precoce è importante: intervenire tempestivamente può ridurre il rischio di complicanze future e contribuire a preservare la salute metabolica nel lungo periodo.
 
 È proprio la continuità delle abitudini, più che la rigidità delle regole, a fare la differenza nel miglioramento della sensibilità insulinica e nella prevenzione delle complicanze metaboliche.

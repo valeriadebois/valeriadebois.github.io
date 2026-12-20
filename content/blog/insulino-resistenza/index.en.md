@@ -95,6 +95,6 @@ In the case of insulin resistance, the goal is not to intervene with drastic, te
 
 In most cases, yes. Through lifestyle changes such as a balanced diet, regular physical activity, adequate sleep and good stress management, insulin sensitivity can be significantly improved.
 
-This is why early diagnosis matters: acting promptly can reduce the risk of future complications and help preserve metabolic health in the long term. In the case of insulin resistance, the goal is not to intervene with drastic, temporary solutions, but to build over time a balanced lifestyle that combines mindful eating and regular movement.
+This is why early diagnosis matters: acting promptly can reduce the risk of future complications and help preserve metabolic health in the long term.
 
 It is the continuity of habits, more than the rigidity of rules, that makes the difference in improving insulin sensitivity and preventing metabolic complications.

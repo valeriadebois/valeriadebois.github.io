@@ -8,7 +8,7 @@ card_bg: "#F9D5D8"
 home: 2
 ---
 
-Il lipedema è una malattia cronica e progressiva che colpisce prevalentemente le donne e si caratterizza per un accumulo anomalo e simmetrico di tessuto adiposo sottocutaneo, soprattutto a livello di gambe e, in alcuni casi, delle braccia, con risparmio tipico di mani e piedi.  Si tratta di una condizione spesso confusa con obesità o ritenzione idrica, ma con caratteristiche cliniche ben distinte e un impatto significativo sulla qualità della vita. Il tessuto adiposo coinvolto è infatti frequentemente dolente alla pressione e associato a una maggiore sensibilità e fragilità capillare, con possibile comparsa di lividi spontanei e sensazione di pesantezza.
+Il lipedema è una malattia cronica e progressiva che colpisce prevalentemente le donne e si caratterizza per un accumulo anomalo e simmetrico di tessuto adiposo sottocutaneo, soprattutto a livello di gambe e, in alcuni casi, delle braccia, con risparmio tipico di mani e piedi. Si tratta di una condizione spesso confusa con obesità o ritenzione idrica, ma con caratteristiche cliniche ben distinte e un impatto significativo sulla qualità della vita. Il tessuto adiposo coinvolto è infatti frequentemente dolente alla pressione e associato a una maggiore sensibilità e fragilità capillare, con possibile comparsa di lividi spontanei e sensazione di pesantezza.
 
 Nonostante l'impatto clinico sulla salute e sulla qualità della vita delle donne, il lipedema è ampiamente sottovalutato e diagnosticato erroneamente come obesità classica, ritardando il trattamento appropriato e peggiorando i sintomi della malattia.
 

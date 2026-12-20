@@ -56,7 +56,7 @@ Uno degli aspetti più interessanti dell'autosvezzamento riguarda la possibilit�
 
 Lo svezzamento rappresenta molto più dell'introduzione di nuovi alimenti: è l'inizio della costruzione del rapporto del bambino con il cibo. Che si scelga uno svezzamento tradizionale, un autosvezzamento o una modalità intermedia, ciò che conta davvero è offrire un'alimentazione adeguata, varia e sicura, rispettando i segnali del bambino e favorendo un clima positivo durante i pasti. L'obiettivo non è trovare il metodo perfetto, ma accompagnare il bambino nella scoperta del cibo con consapevolezza, gradualità e serenità. Ogni famiglia ha esigenze diverse, così come ogni bambino ha tempi e modalità di apprendimento propri. Per questo motivo l'approccio migliore è spesso quello che riesce a coniugare evidenze scientifiche, serenità familiare e rispetto dello sviluppo individuale.
 
-## I falsi miti più diffusi:
+## I falsi miti più diffusi
 
 ### "Con l'autosvezzamento il bambino mangia quello che vuole"
 

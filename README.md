@@ -48,6 +48,17 @@ No output means the address and the number are hidden.
    `card_bg` is the color around it.
 4. To show it on Home, give it `home: 1`, `2` or `3`, and remove that number from the article that had it.
 
+## Tab icon
+
+The browser tab icon is `assets/img/equilibrio.png` on a cream square (`#F9F6F2`, the site's `--panel` colour).
+`tools/make-favicons.py` writes the three sizes into `static/`. Run it again after a change to the picture:
+
+```bash
+python3 tools/make-favicons.py assets/img/equilibrio.png static
+```
+
+It needs Pillow (`PIL`).
+
 ## Publish
 
 A push to `main` builds the site and publishes it with GitHub Actions (`.github/workflows/hugo.yaml`).
