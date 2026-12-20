@@ -1,7 +1,7 @@
 ---
 title: "Insulin resistance: symptoms, causes and the role of diet"
 slug: insulin-resistance
-summary: "In recent years we hear more and more about insulin resistance, especially in relation to overweight, type 2 diabetes and Polycystic Ovary Metabolic Syndrome."
+summary: "In recent years we hear more and more about insulin resistance, especially in relation to overweight, type 2 diabetes and Polyendocrine Metabolic Ovarian Syndrome."
 blog_section: 1
 weight: 11
 mins: 6
@@ -9,7 +9,7 @@ card_bg: "#D6EBFB"
 home: 1
 ---
 
-In recent years we hear more and more about insulin resistance, especially in relation to overweight, type 2 diabetes and Polycystic Ovary Metabolic Syndrome (PMOS), previously known as Polycystic Ovary Syndrome (PCOS). But what does it really mean? And above all, how can diet help prevent or manage it? Before going into these considerations, it is essential to clarify the role of insulin in the body.
+In recent years we hear more and more about insulin resistance, especially in relation to overweight, type 2 diabetes and Polyendocrine Metabolic Ovarian Syndrome (PMOS), previously known as Polycystic Ovary Syndrome (PCOS). But what does it really mean? And above all, how can diet help prevent or manage it? Before going into these considerations, it is essential to clarify the role of insulin in the body.
 
 ## What insulin is
 
