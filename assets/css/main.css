@@ -70,7 +70,7 @@ body { margin: 0; }
 .nav-link {
   font-family: var(--disp);
   font-weight: 800;
-  font-size: 14.5px;
+  font-size: 16.5px;
   letter-spacing: 0.3px;
   text-decoration: none;
   cursor: pointer;
@@ -148,7 +148,7 @@ span.lang-btn { cursor: default; }
 .overlay[hidden] { display: none; }
 .overlay-link {
   font-family: var(--disp);
-  font-size: 24px;
+  font-size: 27px;
   font-weight: 900;
   letter-spacing: 0.3px;
   text-decoration: none;
@@ -158,7 +158,7 @@ span.lang-btn { cursor: default; }
 }
 .overlay-close {
   font-family: var(--disp);
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 800;
   letter-spacing: 0.3px;
   color: var(--rosa);
@@ -269,7 +269,7 @@ span.lang-btn { cursor: default; }
   min-height: 48px;
   font-family: var(--disp);
   font-weight: 800;
-  font-size: 15px;
+  font-size: 17px;
   letter-spacing: 0.3px;
   text-decoration: none;
   border-radius: var(--r);
@@ -636,7 +636,7 @@ span.lang-btn { cursor: default; }
   gap: 8px;
   font-family: var(--disp);
   font-weight: 800;
-  font-size: 14px;
+  font-size: 16px;
   letter-spacing: 0.3px;
   text-decoration: none;
   color: var(--ink);
