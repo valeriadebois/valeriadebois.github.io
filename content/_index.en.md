@@ -49,5 +49,5 @@ blog:
 contact:
   title: Contact
   lead: If you’d like to know more or book a consultation, write to me!
-  more: Go to contact →
+  button: Go to contact
 ---
