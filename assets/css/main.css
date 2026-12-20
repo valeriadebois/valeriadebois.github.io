@@ -490,19 +490,6 @@ span.lang-btn { cursor: default; }
   background-repeat: no-repeat;
   background-position: center;
 }
-.card-placeholder {
-  width: 100%;
-  height: 132px;
-  box-sizing: border-box;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 12px;
-  text-align: center;
-  border-bottom: 1px solid var(--line);
-  background: repeating-linear-gradient(135deg, #EEEADE 0 8px, #F5F2E9 8px 16px);
-}
-.card-placeholder span { font-family: 'Courier New', monospace; font-size: 11px; line-height: 1.4; color: #9B9482; }
 .card-body { padding: 16px 18px 18px; flex: 1 1 auto; display: flex; flex-direction: column; }
 .card-title {
   font-family: var(--disp);
@@ -599,7 +586,7 @@ span.lang-btn { cursor: default; }
     padding: 2px 20px 10px;
   }
   .card { flex: 0 0 78%; max-width: 300px; scroll-snap-align: start; }
-  .card-img, .card-placeholder { height: 120px; }
+  .card-img { height: 120px; }
 
   .blog-main { padding: 14px 0 10px; }
   .blog-head { max-width: none; text-align: center; margin: 0 0 28px; }

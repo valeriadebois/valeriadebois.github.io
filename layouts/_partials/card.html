@@ -5,8 +5,6 @@
 <article class="card">
   {{- with $p.Resources.GetMatch "card.*" }}
   <div role="presentation" class="card-img" style="{{ printf "background-image:url(%q); background-color:%s;" (print $up (strings.TrimPrefix "/" .RelPermalink)) ($p.Params.card_bg | default "#fff") | safeCSS }}"></div>
-  {{- else }}
-  <div class="card-placeholder"><span>{{ $p.Params.image_hint }}</span></div>
   {{- end }}
   <div class="card-body">
     <h3 class="card-title">{{ $p.Title }}</h3>

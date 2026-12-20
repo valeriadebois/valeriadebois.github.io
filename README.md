@@ -10,6 +10,8 @@ hugo server
 
 Open http://localhost:1313/.
 
+Use the same Hugo version as the GitHub build: `HUGO_VERSION` in `.github/workflows/hugo.yaml`.
+
 ## Where the text lives
 
 Each page has an Italian file (`.it.md`) and an English file (`.en.md`) side by side.

@@ -6,12 +6,12 @@ disableKinds = ['taxonomy', 'term', 'rss']
 
 [languages]
   [languages.it]
-    languageName = 'Italiano'
-    languageCode = 'it-IT'
+    label = 'Italiano'
+    locale = 'it-IT'
     weight = 1
   [languages.en]
-    languageName = 'English'
-    languageCode = 'en-GB'
+    label = 'English'
+    locale = 'en-GB'
     weight = 2
 
 # Links used in several pages. Email and WhatsApp go into the HTML only in base64:

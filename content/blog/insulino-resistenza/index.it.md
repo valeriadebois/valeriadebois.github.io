@@ -8,7 +8,7 @@ card_bg: "#D6EBFB"
 home: 1
 ---
 
-Negli ultimi anni si sente parlare sempre più spesso di insulino-resistenza, soprattutto in relazione a sovrappeso, diabete di tipo 2 e nella Sindrome Ovarica Poliendocrina Metabolica (PMOS), precedentemente nota come Sindrome dell'Ovaio Policistico (PCOS). Ma che cosa significa realmente? E soprattutto, come può l'alimentazione aiutare a prevenirla o gestirla? Prima di entrare nel merito di queste considerazioni, è fondamentale chiarire il ruolo dell’insulina all’interno dell’organismo.
+Negli ultimi anni si sente parlare sempre più spesso di insulino-resistenza, soprattutto in relazione a sovrappeso, diabete di tipo 2 e alla Sindrome Ovarica Poliendocrina Metabolica (PMOS), precedentemente nota come Sindrome dell'Ovaio Policistico (PCOS). Ma che cosa significa realmente? E soprattutto, come può l'alimentazione aiutare a prevenirla o gestirla? Prima di entrare nel merito di queste considerazioni, è fondamentale chiarire il ruolo dell’insulina all’interno dell’organismo.
 
 ## Cos’è l’insulina
 
