@@ -89,16 +89,14 @@
   <section class="block">
     <div class="block-head">
       <h2 class="block-title">{{ $p.contact.title }}</h2>
+      <a href="{{ (site.GetPage "/contatti").RelPermalink }}" class="more-link">{{ $p.contact.more }}</a>
     </div>
     <p class="home-lead-wide{{ with $p.contact.lead_tone }} is-{{ . }}{{ end }}">{{ $p.contact.lead }}</p>
-    {{- /* The same contact links as the hero, and a button to the Contatti page. */}}
-    <div class="home-contact-row">
-      <div class="social-row home-contact-social">
-        {{- range $p.hero.social }}
-        {{ partial "contact-link.html" (dict "icon" .icon "label" .label "size" "sm" "class" "social-link") }}
-        {{- end }}
-      </div>
-      <a href="{{ (site.GetPage "/contatti").RelPermalink }}" class="btn-primary">{{ $p.contact.button }}</a>
+    {{- /* The same contact links as the hero. */}}
+    <div class="social-row home-contact-social">
+      {{- range $p.hero.social }}
+      {{ partial "contact-link.html" (dict "icon" .icon "label" .label "size" "sm" "class" "social-link") }}
+      {{- end }}
     </div>
   </section>
 </main>

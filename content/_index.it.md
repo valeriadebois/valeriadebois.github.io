@@ -52,5 +52,5 @@ contact:
   lead: Se vuoi saperne di più o vuoi prenotare una consulenza, scrivimi!
   # soft: dark grey text (#2A2521), as in the Italian design. Leave it out for black.
   lead_tone: soft
-  button: Vai ai contatti
+  more: Vai ai contatti →
 ---
