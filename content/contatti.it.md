@@ -18,7 +18,7 @@ places:
     address: Via Nino Bixio, 1, 63077
     map: https://maps.app.goo.gl/YiXYXzm5de6A35vj7
 online_title: Consulenza online
-online_text: "Se non puoi raggiungere lo studio, possiamo lavorare insieme anche a distanza, ovunque tu sia. La consulenza online segue lo stesso percorso di quella in studio: un primo colloquio di ascolto e valutazione, un piano alimentare personalizzato e incontri di controllo per accompagnarti nel tempo."
+online_text: "Se non puoi raggiungere lo studio, possiamo lavorare insieme anche a distanza. La consulenza online segue lo stesso percorso di quella in studio: un primo colloquio di ascolto e valutazione, un piano alimentare personalizzato e incontri di controllo per accompagnarti nel tempo."
 card_title: Dove contattarmi
 # icon: instagram, email, whatsapp or facebook. The addresses are in hugo.toml ([params]).
 # For email and whatsapp, no label means the address or the number is shown.

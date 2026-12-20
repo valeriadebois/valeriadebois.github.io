@@ -18,7 +18,7 @@ places:
     address: Via Nino Bixio, 1, 63077
     map: https://maps.app.goo.gl/YiXYXzm5de6A35vj7
 online_title: Online consultation
-online_text: "If you can’t reach the practice, we can also work together remotely, wherever you are. The consultation takes place by video call and follows the same path as an in-person one: a first meeting to listen and assess, a personalised nutrition plan and follow-up sessions to support you over time."
+online_text: "If you can’t reach the practice, we can also work together remotely. The consultation takes place by video call and follows the same path as an in-person one: a first meeting to listen and assess, a personalised nutrition plan and follow-up sessions to support you over time."
 card_title: How to contact me
 # icon: instagram, email, whatsapp or facebook. The addresses are in hugo.toml ([params]).
 # For email and whatsapp, no label means the address or the number is shown.
