@@ -772,8 +772,10 @@ span.lang-btn { cursor: default; }
 
 /* ---------- Home: Contatti section ---------- */
 
+.home-contact-head { margin-bottom: 6px; }
 .home-contact-social { justify-content: flex-start; }
 
 @media (max-width: 639.98px) {
+  .home-contact-head { margin-bottom: 4px; }
   .home-contact-social { gap: 4px 22px; }
 }
