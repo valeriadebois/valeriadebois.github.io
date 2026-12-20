@@ -61,11 +61,14 @@ The GitHub Actions build sets the address from the Pages settings (Settings → 
 so the build follows the domain by itself.
 The repo has no `static/CNAME` file: GitHub ignores it when a custom workflow publishes the site.
 
+Settings → Pages → "Enforce HTTPS" is ticked, so every visit goes to HTTPS.
+
 DNS records on Cloudflare, all "DNS only" (grey cloud), so GitHub can issue the HTTPS certificate:
 
 | Type | Name | Value |
 |------|------|-------|
 | A | `@` | `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` (one record each) |
+| AAAA | `@` | `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153` (one record each) |
 | CNAME | `www` | `valeriadebois.github.io` |
 | TXT | `_github-pages-challenge-valeriadebois` | value from GitHub, keeps the domain verified |
 
